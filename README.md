@@ -2,7 +2,7 @@
 
 Cuadro de mando, análisis y avisos sobre los libros `Control_Eventos` de PFCM.
 
-**LIVE:** https://josehino.github.io/control-eventos-pfcm/ — acceso libre, sin login.
+**LIVE:** https://ammaconsulting.github.io/control-eventos-pfcm/ — acceso libre, sin login.
 
 ## Arquitectura
 
